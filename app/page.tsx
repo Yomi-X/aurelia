@@ -15,6 +15,7 @@ export default function Home() {
           alt="Luxury AURELIA beauty and wellness studio interior"
           fill
           priority
+          unoptimized
           className="object-cover"
         />
 

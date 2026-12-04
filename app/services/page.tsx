@@ -61,6 +61,7 @@ export default function ServicesPage() {
                   alt={service.category}
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
+                  unoptimized
                   className="object-cover transition-transform duration-700 hover:scale-105"
                 />
               </div>

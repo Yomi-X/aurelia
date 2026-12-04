@@ -31,6 +31,7 @@ export default function Services() {
               src="/images/services/skin.jpg"
               alt="Luxury skincare and facial treatment"
               fill
+              unoptimized
               className="object-cover transition-transform duration-700 hover:scale-105"
             />
           </div>
@@ -55,6 +56,7 @@ export default function Services() {
               src="/images/services/nails.jpg"
               alt="Elegant nail care and beauty treatment"
               fill
+              unoptimized
               className="object-cover transition-transform duration-700 hover:scale-105"
             />
           </div>
@@ -79,6 +81,7 @@ export default function Services() {
               src="/images/services/wellness.jpg"
               alt="Peaceful luxury body and wellness treatment"
               fill
+              unoptimized
               className="object-cover transition-transform duration-700 hover:scale-105"
             />
           </div>

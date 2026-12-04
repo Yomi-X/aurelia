@@ -35,6 +35,7 @@ export default function AboutPage() {
             src="/images/hero/aurelia-hero.jpg"
             alt="The elegant AURELIA beauty and wellness experience"
             fill
+            unoptimized
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
           />
